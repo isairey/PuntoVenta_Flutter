@@ -48,8 +48,8 @@ El proyecto combina:
 
 1. Clonar el repositorio  
 ```bash
-git clone https://github.com/tu_usuario/tu_repositorio.git
-cd tu_repositorio
+git clone https://github.com/isairey/PuntoVenta_Flutter.git
+cd PuntoVenta_Flutter
 Configurar backend PHP
 Configurar el servidor (XAMPP, LAMP, etc)
 Importar la base de datos MySQL (archivo database.sql)
@@ -80,7 +80,6 @@ Este proyecto está bajo la licencia MIT. Revisa el archivo LICENSE para más de
 
 Contacto
 
-Si tienes dudas o quieres colaborar, contáctame por correo: [tu_email@example.com
-]
+Si tienes dudas o quieres colaborar, contáctame por correo: isaireyes2003@gmail.com
 
 ¡Gracias por visitar este proyecto! 🚀
